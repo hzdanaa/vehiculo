@@ -1,0 +1,17 @@
+public class Motocicleta extends Vehiculo {
+
+    private int cilindrada;
+
+    public Motocicleta(String marca, String modelo, int velocidadMaxima, int cilindrada) {
+        super(marca, modelo, velocidadMaxima);
+        this.cilindrada = cilindrada;
+    }
+
+    @Override
+    public void mostrarInformacion() {
+        System.out.println("Marca: " + marca);  // acceso directo protected
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Velocidad Máxima: " + velocidadMaxima + " km/h");
+        System.out.println("Cilindrada: " + cilindrada + " cc");
+    }
+}

@@ -1,0 +1,7 @@
+public class Main.java {
+    public static void main(String[] args) {
+
+        Motocicleta moto = new Motocicleta("Yamaha", "R6", 280, 600);
+        moto.mostrarInformacion();
+    }
+}
